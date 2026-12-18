@@ -1,7 +1,7 @@
 {
   "packages": {
-    "nodePackages.pnpm": "latest",
-    "bun":               "latest"
+    "bun":  "latest",
+    "pnpm": "latest"
   },
   "shell": {
     "init_hook": null,

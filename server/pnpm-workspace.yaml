@@ -1,0 +1,4 @@
+allowBuilds:
+  supabase: true
+minimumReleaseAgeExclude:
+  - '@pgstack-io/supabase-js@0.2.0'

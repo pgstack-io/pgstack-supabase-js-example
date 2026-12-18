@@ -6,7 +6,7 @@ const Nav = () => {
     <Box bg="tomato" w="100%" p={4} color="white">
       <Flex>
         <Heading as="h2" size="md" isTruncated>
-          Bemi ToDos
+          PgStack ToDos
         </Heading>
       </Flex>
     </Box>

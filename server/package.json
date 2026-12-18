@@ -1,6 +1,6 @@
 {
   "dependencies": {
-    "@bemi-db/supabase-js": "^0.1.0",
+    "@pgstack-io/supabase-js": "^0.2.0",
     "@supabase/supabase-js": "^2.43.5"
   },
   "devDependencies": {

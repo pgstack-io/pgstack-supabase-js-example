@@ -1,5 +1,5 @@
 import { createClient, SupabaseClient } from 'https://esm.sh/@supabase/supabase-js@2.43.5'
-import { setContext } from 'https://esm.sh/@bemi-db/supabase-js@0.1.0'
+import { setContext } from 'https://esm.sh/@pgstack-io/supabase-js@0.2.0'
 
 const CORS_HEADERS = {
   'Access-Control-Allow-Origin': '*',
